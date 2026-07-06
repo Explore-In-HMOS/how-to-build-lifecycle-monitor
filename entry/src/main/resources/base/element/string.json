@@ -1,0 +1,512 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Wearable lifecycle monitor"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Shows a floating lifecycle diagnostic overlay"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Lifecycle Monitor"
+    },
+    {
+      "name": "ability_state_background",
+      "value": "BACKGROUND"
+    },
+    {
+      "name": "ability_state_backgrounding",
+      "value": "BACKGROUNDING"
+    },
+    {
+      "name": "ability_state_create",
+      "value": "CREATE"
+    },
+    {
+      "name": "ability_state_focus",
+      "value": "FOCUS"
+    },
+    {
+      "name": "ability_state_foreground",
+      "value": "FOREGROUND"
+    },
+    {
+      "name": "ability_state_foregrounding",
+      "value": "FOREGROUNDING"
+    },
+    {
+      "name": "ability_state_ready",
+      "value": "READY"
+    },
+    {
+      "name": "ability_state_terminated",
+      "value": "TERMINATED"
+    },
+    {
+      "name": "ability_state_unknown",
+      "value": "STATE_%d"
+    },
+    {
+      "name": "action_add_marker",
+      "value": "Add Marker"
+    },
+    {
+      "name": "action_clear_log",
+      "value": "Clear Log"
+    },
+    {
+      "name": "action_pause",
+      "value": "Pause"
+    },
+    {
+      "name": "action_resume",
+      "value": "Resume"
+    },
+    {
+      "name": "action_snapshot",
+      "value": "Snapshot"
+    },
+    {
+      "name": "action_view_filter",
+      "value": "View %s"
+    },
+    {
+      "name": "detail_ability_created",
+      "value": "Ability instance created."
+    },
+    {
+      "name": "detail_ability_destroyed",
+      "value": "Ability instance destroyed."
+    },
+    {
+      "name": "detail_callback_id",
+      "value": "callbackId=%d"
+    },
+    {
+      "name": "detail_circular_overlay_loaded",
+      "value": "Circular lifecycle overlay loaded."
+    },
+    {
+      "name": "detail_code_message",
+      "value": "code=%s %s"
+    },
+    {
+      "name": "detail_developer_cleared",
+      "value": "Developer cleared the overlay timeline."
+    },
+    {
+      "name": "detail_event_capture_active",
+      "value": "Event capture is active."
+    },
+    {
+      "name": "detail_event_capture_paused",
+      "value": "Event capture is paused."
+    },
+    {
+      "name": "detail_inserted_checkpoint",
+      "value": "Developer inserted a checkpoint."
+    },
+    {
+      "name": "detail_lifecycle_monitor_opened",
+      "value": "Wearable lifecycle monitor opened."
+    },
+    {
+      "name": "detail_main_window_created",
+      "value": "Main window stage created."
+    },
+    {
+      "name": "detail_main_window_destroyed",
+      "value": "Main window stage destroyed."
+    },
+    {
+      "name": "detail_no_lifecycle_events",
+      "value": "No lifecycle events yet"
+    },
+    {
+      "name": "detail_observer_id",
+      "value": "observerId=%d"
+    },
+    {
+      "name": "detail_pid_uid",
+      "value": "%s pid=%d"
+    },
+    {
+      "name": "detail_query_running_abilities",
+      "value": "Querying currently running abilities."
+    },
+    {
+      "name": "detail_registering_monitors",
+      "value": "Registering process lifecycle monitors."
+    },
+    {
+      "name": "detail_removing_monitors",
+      "value": "Removing process lifecycle monitors."
+    },
+    {
+      "name": "detail_running_ability",
+      "value": "%s | pid=%d uid=%d"
+    },
+    {
+      "name": "detail_system_empty_ability_list",
+      "value": "The system returned an empty ability list."
+    },
+    {
+      "name": "detail_watch_app_background",
+      "value": "Watch app moved behind another surface."
+    },
+    {
+      "name": "detail_watch_app_foreground",
+      "value": "Watch app is visible and interactive."
+    },
+    {
+      "name": "event_count",
+      "value": "%d events"
+    },
+    {
+      "name": "event_log_line",
+      "value": "LM_EVENT id=%d time=%s tone=%s source=%s title=%s detail=%s"
+    },
+    {
+      "name": "fallback_ability",
+      "value": "UnknownAbility"
+    },
+    {
+      "name": "fallback_bundle",
+      "value": "unknown bundle"
+    },
+    {
+      "name": "fallback_error_code",
+      "value": "-"
+    },
+    {
+      "name": "fallback_latest_source",
+      "value": "Lifecycle"
+    },
+    {
+      "name": "fallback_latest_title",
+      "value": "Waiting"
+    },
+    {
+      "name": "fallback_module",
+      "value": "entry"
+    },
+    {
+      "name": "fallback_process_bundle",
+      "value": "unknown"
+    },
+    {
+      "name": "filter_all",
+      "value": "All"
+    },
+    {
+      "name": "filter_error",
+      "value": "Error"
+    },
+    {
+      "name": "filter_life",
+      "value": "Life"
+    },
+    {
+      "name": "filter_state",
+      "value": "State"
+    },
+    {
+      "name": "hilog_failed_color_mode",
+      "value": "Failed to set colorMode. Cause: %{public}s"
+    },
+    {
+      "name": "hilog_failed_load_content",
+      "value": "Failed to load the content. Cause: %{public}s"
+    },
+    {
+      "name": "hilog_tag_backup",
+      "value": "testTag"
+    },
+    {
+      "name": "hilog_tag_lifecycle_monitor",
+      "value": "LifecycleMonitor"
+    },
+    {
+      "name": "label_latest_event",
+      "value": "Latest event"
+    },
+    {
+      "name": "label_no_events",
+      "value": "No events"
+    },
+    {
+      "name": "label_running_abilities",
+      "value": "Running abilities"
+    },
+    {
+      "name": "log_backup_ok",
+      "value": "onBackup ok"
+    },
+    {
+      "name": "log_restore_ok",
+      "value": "onRestore ok %{public}s"
+    },
+    {
+      "name": "page_capture",
+      "value": "Capture"
+    },
+    {
+      "name": "page_event_log",
+      "value": "Event Log"
+    },
+    {
+      "name": "page_lifecycle",
+      "value": "Lifecycle"
+    },
+    {
+      "name": "page_snapshot",
+      "value": "Snapshot"
+    },
+    {
+      "name": "page_test_marker",
+      "value": "Test Marker"
+    },
+    {
+      "name": "source_ability_lifecycle_callback",
+      "value": "AbilityLifecycleCallback"
+    },
+    {
+      "name": "source_ability_running_info",
+      "value": "AbilityRunningInfo"
+    },
+    {
+      "name": "source_ability_stage",
+      "value": "AbilityStage"
+    },
+    {
+      "name": "source_ability_state_data",
+      "value": "AbilityStateData"
+    },
+    {
+      "name": "source_application_context",
+      "value": "ApplicationContext"
+    },
+    {
+      "name": "source_overlay",
+      "value": "Overlay"
+    },
+    {
+      "name": "source_ui_ability",
+      "value": "UIAbility"
+    },
+    {
+      "name": "source_window_stage",
+      "value": "WindowStage"
+    },
+    {
+      "name": "status_live",
+      "value": "Live"
+    },
+    {
+      "name": "status_paused",
+      "value": "Paused"
+    },
+    {
+      "name": "title_app_started",
+      "value": "App started"
+    },
+    {
+      "name": "title_app_stopped",
+      "value": "App stopped"
+    },
+    {
+      "name": "title_ability_stage_on_create",
+      "value": "AbilityStage onCreate"
+    },
+    {
+      "name": "title_ability_stage_on_destroy",
+      "value": "AbilityStage onDestroy"
+    },
+    {
+      "name": "title_callback_on_ability_background",
+      "value": "Callback onAbilityBackground"
+    },
+    {
+      "name": "title_callback_on_ability_continue",
+      "value": "Callback onAbilityContinue"
+    },
+    {
+      "name": "title_callback_on_ability_create",
+      "value": "Callback onAbilityCreate"
+    },
+    {
+      "name": "title_callback_on_ability_destroy",
+      "value": "Callback onAbilityDestroy"
+    },
+    {
+      "name": "title_callback_on_ability_foreground",
+      "value": "Callback onAbilityForeground"
+    },
+    {
+      "name": "title_callback_on_window_stage_active",
+      "value": "Callback onWindowStageActive"
+    },
+    {
+      "name": "title_callback_on_window_stage_create",
+      "value": "Callback onWindowStageCreate"
+    },
+    {
+      "name": "title_callback_on_window_stage_destroy",
+      "value": "Callback onWindowStageDestroy"
+    },
+    {
+      "name": "title_callback_on_window_stage_inactive",
+      "value": "Callback onWindowStageInactive"
+    },
+    {
+      "name": "title_entry_ability_background",
+      "value": "EntryAbility background"
+    },
+    {
+      "name": "title_entry_ability_foreground",
+      "value": "EntryAbility foreground"
+    },
+    {
+      "name": "title_entry_ability_on_create",
+      "value": "EntryAbility onCreate"
+    },
+    {
+      "name": "title_entry_ability_on_destroy",
+      "value": "EntryAbility onDestroy"
+    },
+    {
+      "name": "title_foreground_app_changed",
+      "value": "Foreground app changed"
+    },
+    {
+      "name": "title_lifecycle_callback_failed",
+      "value": "Lifecycle callback failed"
+    },
+    {
+      "name": "title_lifecycle_callback_registered",
+      "value": "Lifecycle callback registered"
+    },
+    {
+      "name": "title_lifecycle_callback_removed",
+      "value": "Lifecycle callback removed"
+    },
+    {
+      "name": "title_lifecycle_remove_failed",
+      "value": "Lifecycle remove failed"
+    },
+    {
+      "name": "title_load_content_failed",
+      "value": "Load content failed"
+    },
+    {
+      "name": "title_log_cleared",
+      "value": "Log cleared"
+    },
+    {
+      "name": "title_manual_marker",
+      "value": "Manual marker"
+    },
+    {
+      "name": "title_no_running_ability_data",
+      "value": "No running ability data"
+    },
+    {
+      "name": "title_overlay_ready",
+      "value": "Overlay ready"
+    },
+    {
+      "name": "title_overlay_visible",
+      "value": "Overlay visible"
+    },
+    {
+      "name": "title_paused",
+      "value": "Paused"
+    },
+    {
+      "name": "title_process_created",
+      "value": "Process created"
+    },
+    {
+      "name": "title_process_died",
+      "value": "Process died"
+    },
+    {
+      "name": "title_process_state_changed",
+      "value": "Process state changed"
+    },
+    {
+      "name": "title_resumed",
+      "value": "Resumed"
+    },
+    {
+      "name": "title_snapshot_requested",
+      "value": "Snapshot requested"
+    },
+    {
+      "name": "title_snapshot_unavailable",
+      "value": "Snapshot unavailable"
+    },
+    {
+      "name": "title_state_observer_registered",
+      "value": "State observer registered"
+    },
+    {
+      "name": "title_state_observer_removed",
+      "value": "State observer removed"
+    },
+    {
+      "name": "title_state_observer_remove_failed",
+      "value": "State observer remove failed"
+    },
+    {
+      "name": "title_state_observer_unavailable",
+      "value": "State observer unavailable"
+    },
+    {
+      "name": "title_window_stage_create",
+      "value": "WindowStage create"
+    },
+    {
+      "name": "title_window_stage_destroy",
+      "value": "WindowStage destroy"
+    },
+    {
+      "name": "tone_label_background",
+      "value": "BACK"
+    },
+    {
+      "name": "tone_label_create",
+      "value": "NEW"
+    },
+    {
+      "name": "tone_label_default",
+      "value": "EVT"
+    },
+    {
+      "name": "tone_label_destroy",
+      "value": "END"
+    },
+    {
+      "name": "tone_label_error",
+      "value": "ERR"
+    },
+    {
+      "name": "tone_label_foreground",
+      "value": "FRONT"
+    },
+    {
+      "name": "tone_label_snapshot",
+      "value": "SNAP"
+    },
+    {
+      "name": "tone_label_window",
+      "value": "WIN"
+    },
+    {
+      "name": "title_ability_state",
+      "value": "%s %s"
+    }
+  ]
+}

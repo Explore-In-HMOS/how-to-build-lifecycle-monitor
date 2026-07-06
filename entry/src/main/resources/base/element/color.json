@@ -1,0 +1,128 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "watch_background",
+      "value": "#02050A"
+    },
+    {
+      "name": "watch_outer_ring",
+      "value": "#05080D"
+    },
+    {
+      "name": "watch_inner_ring",
+      "value": "#081019"
+    },
+    {
+      "name": "watch_inner_ring_stroke",
+      "value": "#1B2A39"
+    },
+    {
+      "name": "text_header_primary",
+      "value": "#F6FAFF"
+    },
+    {
+      "name": "text_header_secondary",
+      "value": "#8FA0B6"
+    },
+    {
+      "name": "text_primary",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_event_primary",
+      "value": "#F7FAFF"
+    },
+    {
+      "name": "text_event_secondary",
+      "value": "#8392A7"
+    },
+    {
+      "name": "text_detail",
+      "value": "#8190A4"
+    },
+    {
+      "name": "text_muted",
+      "value": "#6F7F94"
+    },
+    {
+      "name": "text_source",
+      "value": "#91A0B4"
+    },
+    {
+      "name": "text_on_accent",
+      "value": "#071018"
+    },
+    {
+      "name": "accent_primary",
+      "value": "#79D6FF"
+    },
+    {
+      "name": "page_dot_inactive",
+      "value": "#344356"
+    },
+    {
+      "name": "button_primary",
+      "value": "#356BE8"
+    },
+    {
+      "name": "button_secondary",
+      "value": "#2D3948"
+    },
+    {
+      "name": "button_marker",
+      "value": "#7356D8"
+    },
+    {
+      "name": "button_resume",
+      "value": "#23895D"
+    },
+    {
+      "name": "button_pause",
+      "value": "#A56719"
+    },
+    {
+      "name": "event_row_background",
+      "value": "#111C28"
+    },
+    {
+      "name": "panel_background",
+      "value": "#0F1720"
+    },
+    {
+      "name": "tone_create",
+      "value": "#5CE5A1"
+    },
+    {
+      "name": "tone_foreground",
+      "value": "#2ED573"
+    },
+    {
+      "name": "tone_background",
+      "value": "#F5B84B"
+    },
+    {
+      "name": "tone_destroy",
+      "value": "#FF6473"
+    },
+    {
+      "name": "tone_window",
+      "value": "#5FB4FF"
+    },
+    {
+      "name": "tone_snapshot",
+      "value": "#9D8CFF"
+    },
+    {
+      "name": "tone_error",
+      "value": "#FF4F6D"
+    },
+    {
+      "name": "tone_default",
+      "value": "#E7EEF8"
+    }
+  ]
+}
